@@ -1,0 +1,1 @@
+# advanced-clipboard-windows-clipboard-manager
